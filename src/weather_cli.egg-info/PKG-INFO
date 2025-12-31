@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: weather-cli
+Version: 1.0.0
+Summary: Simple Weather CLI using free API with caching
+Author: Tamerlan
+Requires-Python: >=3.10
+Requires-Dist: requests

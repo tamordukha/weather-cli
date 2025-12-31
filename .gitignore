@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# Cache files
+*.cache
+.cache/
+.weather-cli/
+.weather-cli/cache.json
+
+# VSCode settings
+.vscode/
+
+# Pytest cache
+.pytest_cache/
+
+# Temporary files
+*.log
+*.tmp
+tmp/
+temp/
+tempfiles/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Idea / PyCharm
+.idea/

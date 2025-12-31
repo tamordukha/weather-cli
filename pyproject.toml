@@ -1,0 +1,16 @@
+[project]
+name = "weather-cli"
+version = "1.0.0"
+description = "Simple Weather CLI using free API with caching"
+authors = [
+    { name = "Tamerlan" }
+]
+requires-python = ">=3.10"
+
+dependencies = [
+    "requests",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+addopts = "-q"
